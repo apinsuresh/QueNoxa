@@ -15,7 +15,7 @@
 **Objective**: Enhance all global interactive elements (buttons, links, service cards, portfolio items) with glowing, scaling hover effects that match the neon green theme.
 
 ### Phase 2: Scroll Reveals & Flow
-**Status**: ⬜ Not Started
+**Status**: ✅ Complete
 **Objective**: Implement `framer-motion` viewport variants to elegantly fade and slide in content (text, images, containers) as the user scrolls down the page.
 
 ### Phase 3: Parallax & Depth
