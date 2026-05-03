@@ -55,11 +55,11 @@ export default function Hero() {
 
       {/* Parallax Depth Elements */}
       <motion.div
-        className="absolute top-[20%] left-[10%] w-[500px] h-[500px] rounded-full pointer-events-none blur-[120px]"
+        className="absolute top-[20%] left-[10%] w-[500px] h-[500px] rounded-full pointer-events-none blur-[120px] hidden md:block"
         style={{ background: "rgba(124, 255, 0, 0.08)", y: yLayer1 }}
       />
       <motion.div
-        className="absolute top-[60%] right-[5%] w-64 h-64 border border-dashed rounded-full pointer-events-none opacity-20"
+        className="absolute top-[60%] right-[5%] w-64 h-64 border border-dashed rounded-full pointer-events-none opacity-20 hidden md:block"
         style={{ borderColor: "var(--green)", y: yLayer2, rotate: xRotate }}
       />
 

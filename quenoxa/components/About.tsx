@@ -19,7 +19,7 @@ export default function About() {
     <section id="about" className="py-28 px-6 max-w-7xl mx-auto relative overflow-hidden">
       {/* Background Parallax Orb */}
       <motion.div
-        className="absolute -top-20 -right-20 w-96 h-96 rounded-full pointer-events-none blur-[100px] opacity-10"
+        className="absolute -top-20 -right-20 w-96 h-96 rounded-full pointer-events-none blur-[100px] opacity-10 hidden md:block"
         style={{ background: "var(--green)", y: yOrb }}
       />
       <motion.div

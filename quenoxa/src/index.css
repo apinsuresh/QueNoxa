@@ -12,6 +12,11 @@
   --font-exo2: 'Exo 2', sans-serif;
 }
 
+html, body {
+  overflow-x: hidden;
+  background: var(--black);
+}
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -42,7 +47,7 @@ body {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: all 0.25s ease;
+  transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
   border: none;
   outline: none;
   text-decoration: none;
@@ -135,7 +140,7 @@ body {
   padding: 2rem;
   position: relative;
   overflow: hidden;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.4s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .service-card::before {
@@ -163,7 +168,7 @@ body {
   background: var(--card);
   border: 1px solid rgba(255,255,255,0.06);
   overflow: hidden;
-  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  transition: border-color 0.4s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.4s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 .portfolio-card:hover {
