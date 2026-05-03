@@ -17,6 +17,16 @@ const perks = [
   { icon: "◈", title: "Career Support", desc: "Resume reviews, mock interviews, and introductions to our hiring partners." },
 ];
 
+const containerVariants = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.1 } },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, x: 40 },
+  visible: { opacity: 1, x: 0, transition: { duration: 0.5, ease: "easeOut" } },
+};
+
 export default function Internship() {
   return (
     <section
@@ -84,20 +94,21 @@ export default function Internship() {
 
           {/* Perks */}
           <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.65, delay: 0.15 }}
+            variants={containerVariants}
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, amount: 0.2 }}
             className="flex flex-col gap-4"
           >
-            <p
+            <motion.p
+              variants={itemVariants}
               className="text-xs uppercase tracking-widest mb-2"
               style={{ color: "var(--green)", fontFamily: "var(--font-rajdhani)", fontWeight: 700 }}
             >
               What You Get
-            </p>
+            </motion.p>
             {perks.map((perk) => (
-              <div key={perk.title} className="perk-card">
+              <motion.div key={perk.title} variants={itemVariants} className="perk-card">
                 <div className="flex items-start gap-3">
                   <span className="text-xl mt-0.5" style={{ color: "var(--green)" }}>
                     {perk.icon}
@@ -112,7 +123,7 @@ export default function Internship() {
                     <p className="text-white/50 text-sm leading-relaxed">{perk.desc}</p>
                   </div>
                 </div>
-              </div>
+              </motion.div>
             ))}
           </motion.div>
         </div>

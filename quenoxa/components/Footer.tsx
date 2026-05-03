@@ -1,5 +1,7 @@
 "use client";
 
+import { motion } from "framer-motion";
+
 const navLinks = [
   { label: "Services", href: "#services" },
   { label: "Portfolio", href: "#portfolio" },
@@ -16,7 +18,13 @@ export default function Footer() {
       className="border-t"
       style={{ background: "#050505", borderColor: "rgba(255,255,255,0.05)" }}
     >
-      <div className="max-w-7xl mx-auto px-6 py-10">
+      <motion.div 
+        className="max-w-7xl mx-auto px-6 py-10"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+      >
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo */}
           <div className="flex items-center gap-0.5">
@@ -72,7 +80,7 @@ export default function Footer() {
             BUILD · SCALE · INNOVATE
           </p>
         </div>
-      </div>
+      </motion.div>
     </footer>
   );
 }
