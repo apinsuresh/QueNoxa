@@ -19,7 +19,7 @@
 **Objective**: Implement `framer-motion` viewport variants to elegantly fade and slide in content (text, images, containers) as the user scrolls down the page.
 
 ### Phase 3: Parallax & Depth
-**Status**: ⬜ Not Started
+**Status**: ✅ Complete
 **Objective**: Add parallax background elements (like glowing orbs or grid lines) and multi-speed scroll layers to the Hero and About sections to create a 3D, high-end feel.
 
 ### Phase 4: Performance & Polish
