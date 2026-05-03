@@ -25,6 +25,9 @@ export default function Hero() {
 
   const scrollHintOpacity = useTransform(scrollYProgress, [0, 0.05], [1, 0]);
 
+  const yLayer1 = useTransform(scrollYProgress, [0, 1], [0, -400]);
+  const yLayer2 = useTransform(scrollYProgress, [0, 1], [0, 500]);
+
   return (
     <>
       {/* Global Scroll Progress Bar */}
@@ -49,6 +52,16 @@ export default function Hero() {
       <div className="absolute top-20 right-8 w-12 h-12 border-r-2 border-t-2 opacity-30" style={{ borderColor: "var(--green)" }} />
       <div className="absolute bottom-20 left-8 w-12 h-12 border-l-2 border-b-2 opacity-30" style={{ borderColor: "var(--green)" }} />
       <div className="absolute bottom-20 right-8 w-12 h-12 border-r-2 border-b-2 opacity-30" style={{ borderColor: "var(--green)" }} />
+
+      {/* Parallax Depth Elements */}
+      <motion.div
+        className="absolute top-[20%] left-[10%] w-[500px] h-[500px] rounded-full pointer-events-none blur-[120px]"
+        style={{ background: "rgba(124, 255, 0, 0.08)", y: yLayer1 }}
+      />
+      <motion.div
+        className="absolute top-[60%] right-[5%] w-64 h-64 border border-dashed rounded-full pointer-events-none opacity-20"
+        style={{ borderColor: "var(--green)", y: yLayer2, rotate: xRotate }}
+      />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         {/* Label */}

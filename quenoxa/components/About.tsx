@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 
 const values = [
   { title: "Precision", desc: "Every pixel, every line of code intentional." },
@@ -12,8 +12,16 @@ const values = [
 ];
 
 export default function About() {
+  const { scrollYProgress } = useScroll();
+  const yOrb = useTransform(scrollYProgress, [0, 1], [0, -300]);
+
   return (
-    <section id="about" className="py-28 px-6 max-w-7xl mx-auto">
+    <section id="about" className="py-28 px-6 max-w-7xl mx-auto relative overflow-hidden">
+      {/* Background Parallax Orb */}
+      <motion.div
+        className="absolute -top-20 -right-20 w-96 h-96 rounded-full pointer-events-none blur-[100px] opacity-10"
+        style={{ background: "var(--green)", y: yOrb }}
+      />
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         whileInView={{ opacity: 1, y: 0 }}
