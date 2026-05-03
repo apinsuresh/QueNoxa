@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import toast from "react-hot-toast";
 
 import emailjs from "@emailjs/browser";
+import LightRays from "./LightRays";
 
 type FormData = {
   name: string;
@@ -20,7 +21,7 @@ const services = [
   "UI/UX Design",
   "SEO & Performance",
   "Maintenance & Support",
-  "Internship Application",
+  "Custom Systems",
   "Other",
 ];
 
@@ -76,10 +77,25 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="py-28 px-6"
+      className="py-28 px-6 relative overflow-hidden"
       style={{ background: "var(--dark)" }}
     >
-      <div className="max-w-7xl mx-auto">
+      <LightRays
+        raysOrigin="top-center"
+        raysColor="#ffffff"
+        raysSpeed={1}
+        lightSpread={0.5}
+        rayLength={3}
+        followMouse={true}
+        mouseInfluence={0.1}
+        noiseAmount={0}
+        distortion={0}
+        className="opacity-40"
+        pulsating={false}
+        fadeDistance={1}
+        saturation={1}
+      />
+      <div className="max-w-7xl mx-auto relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
